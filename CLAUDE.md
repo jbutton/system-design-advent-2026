@@ -20,7 +20,7 @@ This repo is a public portfolio piece. Code quality, tests and PR history are th
 
 ## Conventions
 
-- Ruby 3.4, stdlib first. No Rails. Add a gem only when it carries real weight, and say why in the PR.
+- Ruby 4.0, stdlib first. No Rails. Add a gem only when it carries real weight, and say why in the PR.
 - `# frozen_string_literal: true` everywhere. Small objects with one job each.
 - Inject time, randomness and storage (a `clock:`, `rng:`, `store:` keyword) so specs are fast and deterministic. No `sleep` in specs.
 - Specs describe behaviour, not implementation. Cover edge cases and concurrency where the design depends on it.

@@ -2,7 +2,7 @@
 
 source "https://rubygems.org"
 
-ruby file: ".ruby-version"
+ruby "~> 4.0"
 
 group :development, :test do
   gem "rake"
