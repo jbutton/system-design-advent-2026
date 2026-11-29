@@ -1,0 +1,33 @@
+# Day __DAY__: __MODULE__
+
+> Problem described in my own words. No questions or answers from the advent are reproduced here.
+
+## The problem
+
+What the system has to do, and the constraints I chose (traffic, data size, latency).
+
+## Design
+
+Main components and how a request flows through them. A small diagram if it helps.
+
+## Trade-offs
+
+| Option | Chosen? | Why |
+|---|---|---|
+| | | |
+
+## What breaks at 10x
+
+The first bottleneck, and what I would change.
+
+## Run it
+
+```sh
+bundle exec rspec days/__DAY_____SLUG__
+```
+
+## How I used Claude
+
+What I did myself, what I asked Claude for (review, test ideas, refactors), and what I changed after review.
+
+## What I learned

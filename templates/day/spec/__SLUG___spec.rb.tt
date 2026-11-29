@@ -1,0 +1,9 @@
+# frozen_string_literal: true
+
+require "__SLUG__"
+
+RSpec.describe __MODULE__ do
+  it "has a first real behaviour" do
+    skip "write the first spec before the code"
+  end
+end

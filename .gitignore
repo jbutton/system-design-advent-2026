@@ -1,0 +1,6 @@
+/.bundle/
+/vendor/
+/tmp/
+/coverage/
+.rspec_status
+.DS_Store
