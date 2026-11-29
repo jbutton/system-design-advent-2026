@@ -37,7 +37,7 @@ bundle exec rake                      # lint + all specs
 bundle exec rake 'new[2,rate_limiter]' # scaffold a new day
 ```
 
-Requires Ruby 3.4 (see `.ruby-version`).
+Requires Ruby 4.0 (see `.ruby-version`; `mise install` picks it up).
 
 ## License
 
